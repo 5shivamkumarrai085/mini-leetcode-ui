@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini LeetCode</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <aside class="sidebar">
+    <h2>Problems</h2>
+    <ul>
+      <li onclick="loadProblem(0)">1. Two Sum</li>
+      <li onclick="loadProblem(1)">2. Reverse String</li>
+    </ul>
+  </aside>
+
+  <main class="main">
+    <h2 id="title">Select a Problem</h2>
+    <p id="description"></p>
+
+    <textarea id="code" placeholder="Write JavaScript code here..."></textarea>
+
+    <button onclick="runCode()">Run Code</button>
+
+    <pre id="output"></pre>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
